@@ -1,3 +1,12 @@
+Buck Converter source --> https://www.youtube.com/watch?v=AmfLhT5SntE&t=153s
+The general purpose of a Buck Converter is to take a higher DC voltage and convert it to a lower DC voltage. Generally this is so that certain PCBs or embedded devices can be powered without destroying or overloading internal function. 
+
+An example would be taking 120V from a current outlet in AC, converting that from AC to DC through a full bridge rectifier with smoothing capacitors, and overloading that directly into say an ESP32, which would most certainly cause the device to burn (considerations on peak voltage = RMS voltage * sqrt(2)). However, if a buck converter is used to bring the 120V down to around 3.3V, then the ESP32 can function without burning (this is a simplified explanation, there are always many other components used along with buck converters like resistors and voltage dividers). 
+
+The benefit of buck converter over other step down voltage systems like voltage dividers is it is much more stable, and it decreases voltage but also increases current. Whereas a voltage divider steps down voltage by dissipating extra voltage through heat.
+
+()
+
 #### sources used
 https://www.youtube.com/watch?v=d8ug0NbaIds <-- amplifier types
 
