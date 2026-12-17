@@ -1,4 +1,4 @@
-Buck Converter source --> https://www.youtube.com/watch?v=AmfLhT5SntE&t=153s
+Buck Converter source --> https://www.youtube.com/watch?v=AmfLhT5SntE&t=153s </br>
 The general purpose of a Buck Converter is to take a higher DC voltage and convert it to a lower DC voltage. Generally this is so that certain PCBs or embedded devices can be powered without destroying or overloading internal function. 
 
 An example would be taking 120 V AC from a wall outlet, converting that from AC to DC through a full bridge rectifier with smoothing capacitors, and overloading that directly into say an ESP32, which would most certainly cause the device to burn (considerations on peak voltage = RMS voltage * sqrt(2), RMS measures AC). 
