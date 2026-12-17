@@ -1,5 +1,5 @@
 Buck Converter source --> https://www.youtube.com/watch?v=AmfLhT5SntE&t=153s </br>
-https://www.youtube.com/watch?v=vQtKPedhi84 </br>
+https://www.youtube.com/watch?v=vQtKPedhi84 <-- this video explains it EXTREMELY well </br>
 
 The general purpose of a Buck Converter is to take a higher DC voltage and convert it to a lower DC voltage. Generally this is so that certain PCBs or embedded devices can be powered without destroying or overloading internal function. 
 
