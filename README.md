@@ -9,6 +9,8 @@ An example would be taking 120 V AC from a wall outlet, converting that from AC 
 
 If it's to be done safely, using a transformer (which isolates and steps down AC) or wall adapter first to isolate AC, a full bridge rectifier to convert and then smooth with capacitors, and then a buck converter is used to bring the lower DC voltage to around 3.3V, and feedback resistors for sensing output voltage, then the ESP32 can function without burning (this is a simplified explanation, there are always many other components used along with buck converters like resistors and voltage dividers). 
 
+Instead of designing a transformer, it is easier to buy a wall adapter. So for a general 120 V AC, can use a 24 V DC wall adapter to allow step down to 15V.
+
 The benefit of buck converter over other step down voltage systems like voltage dividers is it is much more stable, does not waste power through heat, and it decreases voltage but also increases current. Whereas a voltage divider steps down voltage by dissipating extra voltage through heat.
 
 Can go with common voltage outputs, 3.3V, 5V, 9V, 12V, 15V.
