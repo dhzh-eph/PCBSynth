@@ -13,6 +13,9 @@ The benefit of buck converter over other step down voltage systems like voltage 
 
 https://github.com/hulryung/kicad-lcsc-manager <-- used for plugin for LCSC to import specific symbols into KICAD
 
+<img width="1524" height="646" alt="image" src="https://github.com/user-attachments/assets/684c188e-a015-4730-afd8-1aec9ff9dcd9" /> <-- general basic schematic
+
+
 ()
 
 #### sources used
