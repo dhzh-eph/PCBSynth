@@ -11,6 +11,8 @@ If it's to be done safely, using a transformer (which isolates and steps down AC
 
 The benefit of buck converter over other step down voltage systems like voltage dividers is it is much more stable, does not waste power through heat, and it decreases voltage but also increases current. Whereas a voltage divider steps down voltage by dissipating extra voltage through heat.
 
+Can go with common voltage outputs, 3.3V, 5V, 9V, 12V, 15V.
+
 https://github.com/hulryung/kicad-lcsc-manager <-- used for plugin for LCSC to import specific symbols into KICAD
 
 https://www.alldatasheet.com/datasheet-pdf/view/1529246/TECHPUBLIC/TP6841S6.html <-- general basic schematic
