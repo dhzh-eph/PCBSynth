@@ -13,7 +13,9 @@ Instead of designing a transformer, it is easier to buy a wall adapter. So for a
 
 The benefit of buck converter over other step down voltage systems like voltage dividers is it is much more stable, does not waste power through heat, and it decreases voltage but also increases current. Whereas a voltage divider steps down voltage by dissipating extra voltage through heat.
 
-Can go with common voltage outputs, 3.3V, 5V, 9V, 12V, 15V.
+Can go with common voltage outputs, 3.3V, 5V, 9V, 12V, 15V. Lastly, we may also want to use a MOSFET or schottkey diode of sorts, to prevent reverse polarity. (Using a PMOS since its generally better for higher potential sitting at its source. Gate can be set as grounded, since to turn on PMOS requires Vsg >= Vth. We also need to consider whether we want the PMOS in SATURATION or TRIODE. ) As such, setting a PMOS would look something like this.
+
+
 
 https://github.com/hulryung/kicad-lcsc-manager <-- used for plugin for LCSC to import specific symbols into KICAD
 
