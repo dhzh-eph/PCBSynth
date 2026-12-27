@@ -18,6 +18,13 @@ Can go with common voltage outputs, 3.3V, 5V, 9V, 12V, 15V.
 https://github.com/hulryung/kicad-lcsc-manager <-- used for plugin for LCSC to import specific symbols into KICAD
 
 https://www.alldatasheet.com/datasheet-pdf/view/1529246/TECHPUBLIC/TP6841S6.html <-- general basic schematic
+<img width="2348" height="708" alt="image" src="https://github.com/user-attachments/assets/23fa5f46-c653-4327-a330-2061181939d5" /> example schematics </br>
+
+Using the given equations from the designers, parameters can be evaluated to allow for 15V output. Using Vout = 15V, VIN = 24V, fOSC = 800k, deltaL = 0.3 * 0.7A (choosing 0.7A to prevent hardlining on limit of 0.8A).
+<img width="1000" height="830" alt="image" src="https://github.com/user-attachments/assets/482347c3-437d-45b4-9714-15a9e72123d5" />
+<img width="828" height="310" alt="image" src="https://github.com/user-attachments/assets/f543cbfa-8fd4-4423-88ec-b62f9bc728c7" />
+
+
 
 
 ()
