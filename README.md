@@ -33,6 +33,7 @@ Using the equations gives R1/R2 = 17.75, chose to have 178k and 10k, and L > 33.
 <img width="1000" height="830" alt="image" src="https://github.com/user-attachments/assets/482347c3-437d-45b4-9714-15a9e72123d5" />
 <img width="828" height="310" alt="image" src="https://github.com/user-attachments/assets/f543cbfa-8fd4-4423-88ec-b62f9bc728c7" />
 
+<img width="610" height="488" alt="check" src="https://github.com/user-attachments/assets/355db1a8-732f-4b6b-9999-a72be290d5bb" />
 
 
 
