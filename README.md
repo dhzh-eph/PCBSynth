@@ -21,7 +21,7 @@ So if the PMOS is in SAT, this would mean that
 
 As such, setting a PMOS would look something like this.
 
-
+https://www.youtube.com/watch?v=IrB-FPcv1Dc <-- power protection
 
 https://github.com/hulryung/kicad-lcsc-manager <-- used for plugin for LCSC to import specific symbols into KICAD
 
