@@ -36,8 +36,8 @@ Using the equations gives R1/R2 = 17.75, chose to have 178k and 10k, and L > 33.
 <img width="1000" height="830" alt="image" src="https://github.com/user-attachments/assets/482347c3-437d-45b4-9714-15a9e72123d5" />
 <img width="828" height="310" alt="image" src="https://github.com/user-attachments/assets/f543cbfa-8fd4-4423-88ec-b62f9bc728c7" />
 
-Since it's 24V DC from the wall adapter, can use a 40V P-channel MOSFET. Looking at datasheet for 
-
+Since it's 24V DC from the wall adapter, can use a 40V P-channel MOSFET. Looking at datasheet for Si4447ADY (SO-8), VthMax = 2.5V, VgsMax = 20V, and VdsMax = 40V. Using a 12V zener diode can drop gate potential down to within VgsMax. Resistor of 100k ohms can be used as a general standard.
+https://www.vishay.com/docs/67189/si4447ad.pdf <-- datasheet for Si4447ADY
 
 
 ()
