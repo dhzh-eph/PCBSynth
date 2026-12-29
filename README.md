@@ -45,12 +45,11 @@ https://www.vishay.com/docs/67189/si4447ad.pdf <-- datasheet for Si4447ADY
 https://www.alldatasheet.com/datasheet-pdf/view/1444741/ONSEMI/BZX84C12LT1G.html <-- 12V zener diode (BZX84C12LT1G)
 
 First, will test general DC sweep (24V to -24V) for polarity protection using LTspice. Importing approximate models and testing with a test load gives this result.
-<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/10c44962-bd0e-4a08-b850-bba8d1b18ae7" /> </br>
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/6416dd66-8ade-469f-a2a3-651bc2aeee68" />
+ </br>
 
-It can be seen that it is in triode, as it sweeps down linearly. (Close inspection with a cursor shows it's linear ALMOST 1:1). As for the negative range (0V to -24V), it can be seen that the MOSFET quickly clamps down when reverse polarity occurs, allowing for the load to remain mostly protected.
-<img width="2870" height="718" alt="image" src="https://github.com/user-attachments/assets/61561d1c-e066-46cc-b937-b76adc5576a0" />
-
-
+It can be seen that it is in triode, as it sweeps down linearly. (Close inspection with a cursor shows it's linear ALMOST 1:1). As for the negative range (0V to -24V), it can be seen that the MOSFET quickly clamps down when reverse polarity occurs (lowest of -160uV), allowing for the load to remain mostly protected.
+<img width="2878" height="716" alt="image" src="https://github.com/user-attachments/assets/cc0a1fe4-396f-497c-ab51-39c8e2d69b09" /> </br>
 
 #### sources used
 https://www.youtube.com/watch?v=d8ug0NbaIds <-- amplifier types
