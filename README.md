@@ -29,6 +29,8 @@ https://github.com/hulryung/kicad-lcsc-manager <-- used for plugin for LCSC to i
 https://www.alldatasheet.com/datasheet-pdf/view/1529246/TECHPUBLIC/TP6841S6.html <-- general basic schematic
 <img width="2348" height="708" alt="image" src="https://github.com/user-attachments/assets/23fa5f46-c653-4327-a330-2061181939d5" /> example schematics </br>
 
+<img width="610" height="488" alt="check" src="https://github.com/user-attachments/assets/bd4a7571-7c0c-4649-9d4e-20093c4ea416" />
+
 Using the given equations from the designers, parameters can be evaluated to allow for 15V output. Using Vout = 15V, VIN = 24V, fOSC = 800k, deltaL = 0.3 * 0.7A (choosing 0.7A to prevent hardlining on limit of 0.8A).
 Using the equations gives R1/R2 = 17.75, chose to have 178k and 10k, and L > 33.5 uH so chose 47 uH. The rest of the values are kept the same as they do not need to be changed for altering Vout.
 <img width="1000" height="830" alt="image" src="https://github.com/user-attachments/assets/482347c3-437d-45b4-9714-15a9e72123d5" />
@@ -36,8 +38,9 @@ Using the equations gives R1/R2 = 17.75, chose to have 178k and 10k, and L > 33.
 
 <img width="610" height="488" alt="check" src="https://github.com/user-attachments/assets/355db1a8-732f-4b6b-9999-a72be290d5bb" /> </br>
 
-Since it's 24V DC from the wall adapter, can use a 40V P-channel MOSFET. Looking at datasheet for NTMS4177P, Vgsmax = 20V, RdsON = 10 mOhms, and Vth = 2.5V. Would be ideal to use a 12V zener diode.
-https://www.onsemi.com/pdf/datasheet/ntms4177p-d.pdf <-- datasheet for NTMS4177P
+Since it's 24V DC from the wall adapter, can use a 40V P-channel MOSFET. Looking at datasheet for 
+
+
 
 ()
 
