@@ -22,6 +22,7 @@ So if the PMOS is in SAT, this would mean that
 As such, setting a PMOS would look something like this.
 
 https://www.youtube.com/watch?v=IrB-FPcv1Dc <-- power protection
+https://www.youtube.com/watch?v=YYz2ghwiFYI <-- altium reverse polarity
 
 https://github.com/hulryung/kicad-lcsc-manager <-- used for plugin for LCSC to import specific symbols into KICAD
 
@@ -33,8 +34,9 @@ Using the equations gives R1/R2 = 17.75, chose to have 178k and 10k, and L > 33.
 <img width="1000" height="830" alt="image" src="https://github.com/user-attachments/assets/482347c3-437d-45b4-9714-15a9e72123d5" />
 <img width="828" height="310" alt="image" src="https://github.com/user-attachments/assets/f543cbfa-8fd4-4423-88ec-b62f9bc728c7" />
 
-<img width="610" height="488" alt="check" src="https://github.com/user-attachments/assets/355db1a8-732f-4b6b-9999-a72be290d5bb" />
+<img width="610" height="488" alt="check" src="https://github.com/user-attachments/assets/355db1a8-732f-4b6b-9999-a72be290d5bb" /> </br>
 
+Since it's 24V DC from the wall adapter, can use a 40V P-channel MOSFET. 
 
 
 ()
