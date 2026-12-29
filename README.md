@@ -21,7 +21,7 @@ So if the PMOS is in SAT, this would mean that
 
 As such, setting a PMOS would look something like this.
 
-https://www.youtube.com/watch?v=IrB-FPcv1Dc <-- power protection
+https://www.youtube.com/watch?v=IrB-FPcv1Dc <-- power protection, discussion of how to select PMOS models, clamping with ZENER diode
 https://www.youtube.com/watch?v=YYz2ghwiFYI <-- altium reverse polarity
 
 https://github.com/hulryung/kicad-lcsc-manager <-- used for plugin for LCSC to import specific symbols into KICAD
@@ -36,8 +36,8 @@ Using the equations gives R1/R2 = 17.75, chose to have 178k and 10k, and L > 33.
 
 <img width="610" height="488" alt="check" src="https://github.com/user-attachments/assets/355db1a8-732f-4b6b-9999-a72be290d5bb" /> </br>
 
-Since it's 24V DC from the wall adapter, can use a 40V P-channel MOSFET. 
-
+Since it's 24V DC from the wall adapter, can use a 40V P-channel MOSFET. Looking at datasheet for NTMS4177P, Vgsmax = 20V, RdsON = 10 mOhms, and Vth = 2.5V. Would be ideal to use a 12V zener diode.
+https://www.onsemi.com/pdf/datasheet/ntms4177p-d.pdf <-- datasheet for NTMS4177P
 
 ()
 
