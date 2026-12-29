@@ -22,6 +22,8 @@ So if the PMOS is in SAT, this would mean that there is a relatively larger volt
 As such, setting a PMOS would look something like this.
 
 https://www.youtube.com/watch?v=IrB-FPcv1Dc <-- power protection, discussion of how to select PMOS models, clamping with ZENER diode
+<img width="1622" height="1074" alt="image" src="https://github.com/user-attachments/assets/362057b1-e331-488e-a52e-45888c81c1ec" /> reference from video </br>
+
 https://www.youtube.com/watch?v=YYz2ghwiFYI <-- altium reverse polarity
 
 https://github.com/hulryung/kicad-lcsc-manager <-- used for plugin for LCSC to import specific symbols into KICAD
