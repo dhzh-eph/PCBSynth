@@ -44,8 +44,9 @@ Since it's 24V DC from the wall adapter, can use a 40V P-channel MOSFET. Looking
 https://www.vishay.com/docs/67189/si4447ad.pdf <-- datasheet for Si4447ADY
 https://www.alldatasheet.com/datasheet-pdf/view/1444741/ONSEMI/BZX84C12LT1G.html <-- 12V zener diode (BZX84C12LT1G)
 
-First, will test general DC sweep for polarity protection using LTspice. Importing approximate models and testing with a test load gives this result.
-<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/a6ba89d2-2c24-498d-9fc3-574f1dd58803" />
+First, will test general DC sweep (24V to -24V) for polarity protection using LTspice. Importing approximate models and testing with a test load gives this result.
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/10c44962-bd0e-4a08-b850-bba8d1b18ae7" />
+
 
 
 #### sources used
