@@ -35,6 +35,8 @@ https://www.alldatasheet.com/datasheet-pdf/view/1529246/TECHPUBLIC/TP6841S6.html
 
 <img width="548" height="496" alt="image" src="https://github.com/user-attachments/assets/ea9619ec-233e-4611-bb9e-dec289b22ec6" />
 
+## Design calculations and Parts Research
+
 Using the given equations from the designers, parameters can be evaluated to allow for 15V output. Using Vout = 15V, VIN = 24V, fOSC = 800k, deltaL = 0.3 * 0.7A (choosing 0.7A to prevent hardlining on limit of 0.8A).
 Using the equations gives R1/R2 = 17.75, chose to have 178k and 10k, and L > 33.5 uH so chose 47 uH. The rest of the values are kept the same as they do not need to be changed for altering Vout.
 <img width="1000" height="830" alt="image" src="https://github.com/user-attachments/assets/482347c3-437d-45b4-9714-15a9e72123d5" />
