@@ -29,7 +29,7 @@ https://github.com/hulryung/kicad-lcsc-manager <-- used for plugin for LCSC to i
 https://www.alldatasheet.com/datasheet-pdf/view/1529246/TECHPUBLIC/TP6841S6.html <-- general basic schematic
 <img width="2348" height="708" alt="image" src="https://github.com/user-attachments/assets/23fa5f46-c653-4327-a330-2061181939d5" /> example schematics </br>
 
-<img width="548" height="496" alt="image" src="https://github.com/user-attachments/assets/33c82417-b99b-4679-93d6-61ca69415e9d" />
+<img width="548" height="496" alt="image" src="https://github.com/user-attachments/assets/3a7ae4f3-62ca-43a3-aade-8c00db3d7552" />
 
 Using the given equations from the designers, parameters can be evaluated to allow for 15V output. Using Vout = 15V, VIN = 24V, fOSC = 800k, deltaL = 0.3 * 0.7A (choosing 0.7A to prevent hardlining on limit of 0.8A).
 Using the equations gives R1/R2 = 17.75, chose to have 178k and 10k, and L > 33.5 uH so chose 47 uH. The rest of the values are kept the same as they do not need to be changed for altering Vout.
