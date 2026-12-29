@@ -1,3 +1,5 @@
+# TITLE
+
 Buck Converter source --> https://www.youtube.com/watch?v=AmfLhT5SntE&t=153s </br>
 https://www.youtube.com/watch?v=vQtKPedhi84 <-- this video explains it EXTREMELY well </br>
 
@@ -11,9 +13,9 @@ If it's to be done safely, using a transformer (which isolates and steps down AC
 
 Instead of designing a transformer, it is easier to buy a wall adapter. So for a general 120 V AC, can use a 24 V DC wall adapter to allow step down to 15V.
 
-The benefit of buck converter over other step down voltage systems like voltage dividers is it is much more stable, does not waste power through heat, and it decreases voltage but also increases current. Whereas a voltage divider steps down voltage by dissipating extra voltage through heat.
+## Pros and Cons of Buck Converter
 
-Can go with common voltage outputs, 3.3V, 5V, 9V, 12V, 15V. 
+The benefit of buck converter over other step down voltage systems like voltage dividers is it is much more stable, does not waste power through heat, relatively easy to set specific voltage requirements with certain parameters, and it decreases voltage while it increases current. However, a voltage divider steps down voltage by dissipating extra voltage through heat, which may wear down components over a long period of time and wastes extra power. For our case, can go with common voltage outputs, 3.3V, 5V, 9V, 12V, 15V. 
 
 Lastly, we may also want to use a MOSFET or schottkey diode of sorts, to prevent reverse polarity. Using a PMOS since its generally better for higher potential sitting at its source. Gate can be grounded for lower voltage, since to turn on PMOS requires Vsg >= Vth and that PMOS turns ON for 0, OFF for 1. NMOS is less ideal, because the gate would require a separate voltage source that is higher so that Vgs >= Vth. We also need to consider whether we want the PMOS in SATURATION or TRIODE.
 
