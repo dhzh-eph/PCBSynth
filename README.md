@@ -50,7 +50,11 @@ First, will test general DC sweep (24V to -24V) for polarity protection using LT
 <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/6416dd66-8ade-469f-a2a3-651bc2aeee68" />
  </br>
 
-It can be seen that it is in triode, as it sweeps down linearly. (Close inspection with a cursor shows it's linear ALMOST 1:1). As for the negative range (0V to -24V), it can be seen that the MOSFET quickly clamps down when reverse polarity occurs (lowest of -160uV), allowing for the load to remain mostly protected.
+It can be seen that it is in triode, as it sweeps down linearly. (Close inspection with a cursor shows it's linear ALMOST 1:1). The gate to source below also shows expected results, that gate is around 12V, and decreases down to slightly above zero. When the input is fed reverse polarity, gate is also shown to receive barely any input.
+
+<img width="2880" height="782" alt="image" src="https://github.com/user-attachments/assets/59bdf376-064a-47f4-8353-0dfa308679b2" /> </br>
+As for the negative range (0V to -24V), it can be seen that the MOSFET quickly clamps down when reverse polarity occurs (lowest of -160uV), allowing for the load to remain mostly protected.
+
 <img width="2878" height="716" alt="image" src="https://github.com/user-attachments/assets/cc0a1fe4-396f-497c-ab51-39c8e2d69b09" /> </br>
 
 #### sources used
